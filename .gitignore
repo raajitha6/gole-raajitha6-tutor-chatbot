@@ -10,9 +10,6 @@ node_modules/
 .DS_Store
 
 data/*
-
-# Track curated source and evaluation data
-!data/raw/
-!data/processed/
 !data/eval/
-
+data/eval/*
+!data/eval/eval_qns.json

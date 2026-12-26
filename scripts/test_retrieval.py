@@ -1,25 +1,15 @@
-import sys
-from pathlib import Path
-
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
 
 from backend.app.retrieval import retrieve
 
-questions = [
-    "What is the base of the GOLE number system?",
-    "How should GOLE numbers be pronounced?",
-    "What is the order of strokes when writing a GOLE glyph?",
-    "What are the mathematical foundations of GOLE?"
-]
+question = "What formal alphabet is used in the mathematical foundations of GOLE?"
 
-for question in questions:
-    print("\nQUESTION:", question)
+results = retrieve(question, limit=4)
 
-    results = retrieve(question, limit=3)
-
-    for result in results:
-        print(f"\nTitle: {result['title']}")
-        print(f"Score: {result['score']:.4f}")
-        print(f"Source: {result['url']}")
-        print(f"Text: {result['text'][:250]}")
+for i, item in enumerate(results, start=1):
+    print("\n" + "=" * 70)
+    print(f"RESULT {i}")
+    print("Title:", item["title"])
+    print("Score:", item["score"])
+    print("URL:", item["url"])
+    print("\nCONTENT:\n")
+    print(item["text"])
