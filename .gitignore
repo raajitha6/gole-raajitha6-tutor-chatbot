@@ -6,6 +6,13 @@ __pycache__/
 !.env.example
 node_modules/
 .pytest_cache/
-data/
 *.log
 .DS_Store
+
+data/*
+
+# Track curated source and evaluation data
+!data/raw/
+!data/processed/
+!data/eval/
+

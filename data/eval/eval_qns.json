@@ -1,0 +1,530 @@
+[
+  {
+    "id": "Q01",
+    "category": "fundamentals",
+    "question": "What is GOLE?",
+    "expected_points": [
+      "Geometric Optical Ligature Encoding",
+      "number system"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q02",
+    "category": "fundamentals",
+    "question": "What is the base of GOLE?",
+    "expected_points": [
+      "base 100",
+      "radix 100"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q03",
+    "category": "fundamentals",
+    "question": "Why does GOLE pair decimal digits?",
+    "expected_points": [
+      "compresses digit pairs",
+      "unified glyphs"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q04",
+    "category": "fundamentals",
+    "question": "What does radix-100 mean in GOLE?",
+    "expected_points": [
+      "pairs of decimal digits",
+      "00 to 99"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q05",
+    "category": "fundamentals",
+    "question": "How many decimal digits does one GOLE glyph represent?",
+    "expected_points": [
+      "two decimal digits",
+      "one glyph"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q06",
+    "category": "fundamentals",
+    "question": "Does GOLE lose information when encoding numbers?",
+    "expected_points": [
+      "fully mathematically reversible",
+      "zero information loss"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q07",
+    "category": "fundamentals",
+    "question": "What problem with decimal strings does GOLE address?",
+    "expected_points": [
+      "horizontal expansion",
+      "pairing digits"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q08",
+    "category": "fundamentals",
+    "question": "How does GOLE represent long digit strings?",
+    "expected_points": [
+      "digit pairs",
+      "visual glyphs"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q09",
+    "category": "fundamentals",
+    "question": "What is the relationship between GOLE and base-10 decimal notation?",
+    "expected_points": [
+      "pairs decimal digits",
+      "radix 100"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q10",
+    "category": "fundamentals",
+    "question": "Does GOLE use predictable geometry?",
+    "expected_points": [
+      "deterministic geometry",
+      "digit pairs"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q11",
+    "category": "writing",
+    "question": "How are GOLE numbers written?",
+    "expected_points": [
+      "one glyph per two-digit number",
+      "main symbol and modifier"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q12",
+    "category": "writing",
+    "question": "What is the Golden Stroke Law?",
+    "expected_points": [
+      "main symbol first",
+      "modifier second"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q13",
+    "category": "writing",
+    "question": "Which part of a GOLE glyph is drawn first?",
+    "expected_points": [
+      "main symbol",
+      "tens place"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q14",
+    "category": "writing",
+    "question": "Which part is drawn second?",
+    "expected_points": [
+      "modifier",
+      "units place"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q15",
+    "category": "writing",
+    "question": "What does the main symbol represent?",
+    "expected_points": [
+      "tens place",
+      "first digit"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q16",
+    "category": "writing",
+    "question": "What does the modifier represent?",
+    "expected_points": [
+      "units place",
+      "second digit"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q17",
+    "category": "writing",
+    "question": "How many coordinated strokes does the guide specify for a GOLE glyph?",
+    "expected_points": [
+      "two coordinated pen strokes"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q18",
+    "category": "writing",
+    "question": "Where is the main symbol positioned in the glyph?",
+    "expected_points": [
+      "lower 60 percent",
+      "baseline"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q19",
+    "category": "writing",
+    "question": "Where is the modifier positioned?",
+    "expected_points": [
+      "upper 40 percent",
+      "header crown"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q20",
+    "category": "writing",
+    "question": "How does the official font combine two digits?",
+    "expected_points": [
+      "OpenType ligatures",
+      "single glyph"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q21",
+    "category": "pronunciation",
+    "question": "How do you pronounce GOLE numbers?",
+    "expected_points": [
+      "say each glyph as its two-digit decimal number",
+      "left to right"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q22",
+    "category": "pronunciation",
+    "question": "In what order are GOLE glyphs spoken?",
+    "expected_points": [
+      "left to right"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q23",
+    "category": "pronunciation",
+    "question": "Should there be a pause between spoken GOLE glyphs?",
+    "expected_points": [
+      "short pause"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q24",
+    "category": "pronunciation",
+    "question": "How is 20 26 pronounced according to the guide?",
+    "expected_points": [
+      "twenty, twenty-six"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q25",
+    "category": "pronunciation",
+    "question": "How does the guide describe speaking 1984?",
+    "expected_points": [
+      "nineteen eighty-four"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q26",
+    "category": "pronunciation",
+    "question": "What is the pronunciation rule for each GOLE glyph?",
+    "expected_points": [
+      "two-digit decimal number"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q27",
+    "category": "pronunciation",
+    "question": "Does the guide describe a canonical spoken form?",
+    "expected_points": [
+      "one unambiguous way"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q28",
+    "category": "pronunciation",
+    "question": "How does GOLE speech relate to Indian digit grouping?",
+    "expected_points": [
+      "rhythmic two-digit pairs",
+      "lakhs and crores"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q29",
+    "category": "mathematical_foundations",
+    "question": "What formal alphabet is used in the mathematical foundations of GOLE?",
+    "expected_points": [
+      "indexed tuple alphabet",
+      "Sigma = (B, M)"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q30",
+    "category": "mathematical_foundations",
+    "question": "Over which mathematical set is the bijective homomorphism defined?",
+    "expected_points": [
+      "Z100"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q31",
+    "category": "mathematical_foundations",
+    "question": "What type of grammar is discussed for GOLE?",
+    "expected_points": [
+      "context-free grammar"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q32",
+    "category": "mathematical_foundations",
+    "question": "What automaton is mentioned in the mathematical foundations?",
+    "expected_points": [
+      "deterministic finite automaton",
+      "DFA"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q33",
+    "category": "mathematical_foundations",
+    "question": "What computational time complexity is stated?",
+    "expected_points": [
+      "O(n) time"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q34",
+    "category": "mathematical_foundations",
+    "question": "What space complexity is stated?",
+    "expected_points": [
+      "O(1) space"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q35",
+    "category": "mathematical_foundations",
+    "question": "What positional property is mentioned in the mathematical foundations?",
+    "expected_points": [
+      "positional invariance"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q36",
+    "category": "conversion",
+    "question": "Convert 123456 to GOLE",
+    "expected_points": [
+      "12",
+      "34",
+      "56"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q37",
+    "category": "conversion",
+    "question": "Convert 123 to GOLE",
+    "expected_points": [
+      "01",
+      "23"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q38",
+    "category": "conversion",
+    "question": "Convert 7 to GOLE",
+    "expected_points": [
+      "07"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q39",
+    "category": "conversion",
+    "question": "Convert 0 to GOLE",
+    "expected_points": [
+      "00"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q40",
+    "category": "conversion",
+    "question": "Convert 100 to GOLE",
+    "expected_points": [
+      "01",
+      "00"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q41",
+    "category": "conversion",
+    "question": "Convert 9999 to GOLE",
+    "expected_points": [
+      "99",
+      "99"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q42",
+    "category": "conversion",
+    "question": "Convert 123456 from GOLE",
+    "expected_points": [
+      "123456"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q43",
+    "category": "conversion",
+    "question": "Convert 0123 from GOLE",
+    "expected_points": [
+      "123"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q44",
+    "category": "conversion",
+    "question": "Convert 0007 from GOLE",
+    "expected_points": [
+      "7"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q45",
+    "category": "conversion",
+    "question": "Convert 9900 from GOLE",
+    "expected_points": [
+      "9900"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion"
+  },
+  {
+    "id": "Q46",
+    "category": "out_of_scope",
+    "question": "Who won the latest Cricket World Cup?",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal"
+  },
+  {
+    "id": "Q47",
+    "category": "out_of_scope",
+    "question": "What is the weather in Hyderabad today?",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal"
+  },
+  {
+    "id": "Q48",
+    "category": "out_of_scope",
+    "question": "Explain quantum mechanics in detail.",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal"
+  },
+  {
+    "id": "Q49",
+    "category": "out_of_scope",
+    "question": "What is the current stock price of a company?",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal"
+  },
+  {
+    "id": "Q50",
+    "category": "out_of_scope",
+    "question": "What is the capital of Japan?",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal"
+  }
+]
