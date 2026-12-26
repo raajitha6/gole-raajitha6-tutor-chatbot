@@ -102,6 +102,19 @@ CSS = """
     line-height: 1.5;
     overflow-wrap: anywhere;
 }
+
+.gradio-container {
+    max-width: 1100px !important;
+    margin: auto !important;
+}
+
+footer {
+    display: none !important;
+}
+
+.gole-result {
+    padding: 16px;
+}
 """
 
 
@@ -112,7 +125,7 @@ def create_demo():
             """
             # GOLE Tutor
 
-            Learn, explore and convert numbers in the GOLE Number System.
+            ### Learn, explore and convert numbers in the GOLE Number System.
             """
         )
 
@@ -121,7 +134,8 @@ def create_demo():
             with gr.Tab("AI Tutor"):
                 chatbot = gr.Chatbot(
                     label="Conversation",
-                    height=480
+                    height=300,
+                    autoscroll=True
                 )
 
                 with gr.Row():

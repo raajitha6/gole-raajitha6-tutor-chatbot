@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLE Tutor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>GOLE Tutor</h1>
+            <p>Learn the GOLE Number System with AI</p>
+        </header>
+
+        <section class="chat-box" id="chatBox">
+            <div class="message bot">
+                Hello! Ask me anything about the GOLE Number System.
+            </div>
+        </section>
+
+        <form id="chatForm">
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Ask a question..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="sendButton">Send</button>
+        </form>
+
+        <p id="status"></p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
