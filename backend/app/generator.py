@@ -1,4 +1,4 @@
-
+from backend.app.conversion_handler import handle_conversion
 import requests
 from backend.app.retrieval import retrieve
 
@@ -23,6 +23,14 @@ Rules:
 
 
 def generate_answer(question):
+    conversion_answer = handle_conversion(question)
+
+    if conversion_answer is not None:
+        return {
+            "answer": conversion_answer,
+            "sources": [],
+            "type": "conversion"
+        }
     results = retrieve(question, limit=4)
 
     if not results:
