@@ -11,5 +11,4 @@ node_modules/
 
 data/*
 !data/eval/
-data/eval/*
 !data/eval/eval_qns.json

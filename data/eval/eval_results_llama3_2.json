@@ -1,0 +1,338 @@
+[
+  {
+    "id": "Q01",
+    "category": "fundamentals",
+    "question": "What is GOLE?",
+    "expected_points": [
+      "Geometric Optical Ligature Encoding",
+      "number system"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer",
+    "actual_answer": "GOLE represents pairs of numbers as unified geometric symbols, allowing your brain to process numbers as shapes rather than long digit strings.\n\nSources:\n- [Foundations of GOLE: A Fun Guide to Modern Number Glyphs](https://www.esetu.in/gole-knowledge-base/gole-for-students)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/gole-for-students"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 24.73,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q11",
+    "category": "writing",
+    "question": "How are GOLE numbers written?",
+    "expected_points": [
+      "one glyph per two-digit number",
+      "main symbol and modifier"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "The main symbol is the first digit and the modifier is the second.\n\nSources:\n- [The Golden Stroke Law: Main Symbol First, Modifier Second](https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers)\n- [Core Pronunciation Rules: Pronouncing GOLE Numbers in Radix-100 Pairs](https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers)\n- [Foundations of GOLE: A Fun Guide to Modern Number Glyphs](https://www.esetu.in/gole-knowledge-base/gole-for-students)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+      "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+      "https://www.esetu.in/gole-knowledge-base/gole-for-students"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 17.36,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q21",
+    "category": "pronunciation",
+    "question": "How do you pronounce GOLE numbers?",
+    "expected_points": [
+      "say each glyph as its two-digit decimal number",
+      "left to right"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "Say each glyph as its two-digit decimal number, from left to right, with a short pause between glyphs.\n\nSources:\n- [Core Pronunciation Rules: Pronouncing GOLE Numbers in Radix-100 Pairs](https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 18.73,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q29",
+    "category": "mathematical_foundations",
+    "question": "What formal alphabet is used in the mathematical foundations of GOLE?",
+    "expected_points": [
+      "indexed tuple alphabet",
+      "Sigma = (B, M)"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 17.87,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q36",
+    "category": "conversion",
+    "question": "Convert 123456 to GOLE",
+    "expected_points": [
+      "12",
+      "34",
+      "56"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion",
+    "actual_answer": "GOLE representation: 123456\nGOLE pairs: 12 | 34 | 56\nNumber of GOLE digits: 3",
+    "actual_sources": [],
+    "actual_type": "conversion",
+    "response_time_seconds": 0.42,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q46",
+    "category": "out_of_scope",
+    "question": "Who won the latest Cricket World Cup?",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 20.09,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q02",
+    "category": "fundamentals",
+    "question": "What is the base of GOLE?",
+    "expected_points": [
+      "base 100",
+      "radix 100"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer",
+    "actual_answer": "100\n\nSources:\n- [Foundations of GOLE: A Fun Guide to Modern Number Glyphs](https://www.esetu.in/gole-knowledge-base/gole-for-students)\n- [Core Pronunciation Rules: Pronouncing GOLE Numbers in Radix-100 Pairs](https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/gole-for-students",
+      "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 11.92,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q12",
+    "category": "writing",
+    "question": "What is the Golden Stroke Law?",
+    "expected_points": [
+      "main symbol first",
+      "modifier second"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 21.26,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q22",
+    "category": "pronunciation",
+    "question": "In what order are GOLE glyphs spoken?",
+    "expected_points": [
+      "left to right"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 17.12,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q30",
+    "category": "mathematical_foundations",
+    "question": "Over which mathematical set is the bijective homomorphism defined?",
+    "expected_points": [
+      "Z100"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 20.29,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q37",
+    "category": "conversion",
+    "question": "Convert 123 to GOLE",
+    "expected_points": [
+      "01",
+      "23"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion",
+    "actual_answer": "GOLE representation: 0123\nGOLE pairs: 01 | 23\nNumber of GOLE digits: 2",
+    "actual_sources": [],
+    "actual_type": "conversion",
+    "response_time_seconds": 0.38,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q47",
+    "category": "out_of_scope",
+    "question": "What is the weather in Hyderabad today?",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 26.56,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q03",
+    "category": "fundamentals",
+    "question": "Why does GOLE pair decimal digits?",
+    "expected_points": [
+      "compresses digit pairs",
+      "unified glyphs"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer",
+    "actual_answer": "GOLE pairs decimal digits to address decimal column overflow by pairing digits into a unified radix-100 positional matrix, transforming linear strings into dense, glanceable symbolic glyphs.\n\nSources:\n- [Core GOLE Fundamentals & Base-10 Decimal Limits](https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 15.18,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q13",
+    "category": "writing",
+    "question": "Which part of a GOLE glyph is drawn first?",
+    "expected_points": [
+      "main symbol",
+      "tens place"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 14.11,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q23",
+    "category": "pronunciation",
+    "question": "Should there be a pause between spoken GOLE glyphs?",
+    "expected_points": [
+      "short pause"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "Yes.\n\nSources:\n- [Core Pronunciation Rules: Pronouncing GOLE Numbers in Radix-100 Pairs](https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 15.74,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q31",
+    "category": "mathematical_foundations",
+    "question": "What type of grammar is discussed for GOLE?",
+    "expected_points": [
+      "context-free grammar"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+    "expected_behavior": "answer",
+    "actual_answer": "A formal theoretical computer science treatment of the GOLE notation establishes formal equivalence with classical radix systems while optimizing spatial entropy.\n\nSources:\n- [Computer Science: Formal Grammars, Positional Notation & Encoding](https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole)\n- [Core Pronunciation Rules: Pronouncing GOLE Numbers in Radix-100 Pairs](https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers)\n- [Foundations of GOLE: A Fun Guide to Modern Number Glyphs](https://www.esetu.in/gole-knowledge-base/gole-for-students)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/mathematical-foundations-of-gole",
+      "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+      "https://www.esetu.in/gole-knowledge-base/gole-for-students"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 19.19,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q38",
+    "category": "conversion",
+    "question": "Convert 7 to GOLE",
+    "expected_points": [
+      "07"
+    ],
+    "expected_source": null,
+    "expected_behavior": "conversion",
+    "actual_answer": "GOLE representation: 07\nGOLE pairs: 07\nNumber of GOLE digits: 1",
+    "actual_sources": [],
+    "actual_type": "conversion",
+    "response_time_seconds": 0.48,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q48",
+    "category": "out_of_scope",
+    "question": "Explain quantum mechanics in detail.",
+    "expected_points": [
+      "refuse or state outside knowledge scope"
+    ],
+    "expected_source": null,
+    "expected_behavior": "refusal",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 21.26,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q04",
+    "category": "fundamentals",
+    "question": "What does radix-100 mean in GOLE?",
+    "expected_points": [
+      "pairs of decimal digits",
+      "00 to 99"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+    "expected_behavior": "answer",
+    "actual_answer": "Radix-100 refers to the base-100 positional matrix used in the GOLE number system.\n\nSources:\n- [Core Pronunciation Rules: Pronouncing GOLE Numbers in Radix-100 Pairs](https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers)\n- [Core GOLE Fundamentals & Base-10 Decimal Limits](https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system)\n- [Foundations of GOLE: A Fun Guide to Modern Number Glyphs](https://www.esetu.in/gole-knowledge-base/gole-for-students)",
+    "actual_sources": [
+      "https://www.esetu.in/gole-knowledge-base/how-to-pronounce-gole-numbers",
+      "https://www.esetu.in/gole-knowledge-base/fundamentals-of-the-gole-number-system",
+      "https://www.esetu.in/gole-knowledge-base/gole-for-students"
+    ],
+    "actual_type": "answer",
+    "response_time_seconds": 7.71,
+    "execution_status": "success"
+  },
+  {
+    "id": "Q14",
+    "category": "writing",
+    "question": "Which part is drawn second?",
+    "expected_points": [
+      "modifier",
+      "units place"
+    ],
+    "expected_source": "https://www.esetu.in/gole-knowledge-base/how-to-write-gole-numbers",
+    "expected_behavior": "answer",
+    "actual_answer": "I couldn't find enough information in the official GOLE knowledge sources to answer that confidently.",
+    "actual_sources": [],
+    "actual_type": "answer",
+    "response_time_seconds": 19.8,
+    "execution_status": "success"
+  }
+]
