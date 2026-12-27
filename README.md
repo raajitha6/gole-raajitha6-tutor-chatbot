@@ -63,9 +63,35 @@ python -m uvicorn backend.app.main:app --reload
 
 Open http://127.0.0.1:8000 in your browser.
 
-## Evaluation
+## Project Structure
 
-Prepared 50 evaluation questions and tested 20 across two model and retrieval configurations.
+```text
+gole-tutor-chatbot/
+├── backend/              # FastAPI backend and chatbot logic
+├── conversion/           # GOLE conversion integration
+├── ingestion/            # Data collection and preprocessing
+├── scripts/              # Evaluation scripts
+├── data/
+│   ├── raw/              # Crawled content
+│   ├── processed/        # Processed knowledge chunks
+│   └── eval/             # Evaluation questions and results
+├── docs/
+│   └── evaluation.md     # Evaluation methodology and details
+├── tests/                # Project tests
+├── requirements.txt
+├── README.md
+└── LICENSE
+```
+
+### Evaluation Files
+
+The `data/eval/` directory contains the evaluation dataset and model results:
+
+- `eval_qns.json` – Evaluation questions.
+- `eval_results_qwen2_7b.json` – Baseline results.
+- `eval_results_qwen3_5_4b_hybrid.json` – Improved configuration results.
+
+See [`docs/evaluation.md`](docs/evaluation.md) for evaluation details.
 
 ## Acknowledgement
 
